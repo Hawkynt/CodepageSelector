@@ -19,6 +19,8 @@
 
 > An interactive C# application for navigating code pages and picking characters from a 16x16 grid — useful for developers, linguists, and anyone wrangling character encodings.
 
+![CodepageSelector](docs/hero.svg)
+
 ## 🧭 Vision
 
 Picking a character out of a code page is a thing developers, translators and anyone debugging an
